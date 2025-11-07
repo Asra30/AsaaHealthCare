@@ -1,0 +1,44 @@
+.idea/
+.vscode/
+node_modules/
+vendor/
+composer.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and backups
+logs/
+backups/
+*.sql
+*.sqlite
+
+# Uploads and generated files
+uploads/
+uploads/*
+public/uploads/
+backups/
+
+# Environment / config
+.env
+config/config.php
+config/database.php
+config/payhereConfig.php
+
+# XAMPP
+xampp-control.ini
+
+# PHPStorm
+.phpunit.result.cache
+
+# Ignore IDE/editor files
+*.sublime-workspace
+*.sublime-project
+
+# Ignore user-specific files
+*.log
+
+# Don't ignore README or .gitignore themselves
+!.gitignore
+!README.md
